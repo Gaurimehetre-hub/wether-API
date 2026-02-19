@@ -1,2 +1,2 @@
-# wether-API
+# Wether-API
 Based on whether API
